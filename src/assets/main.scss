@@ -1,0 +1,30 @@
+// Variables
+$primary-color: #42b883;
+$secondary-color: #35495e;
+$danger-color: #ff6b6b;
+
+// Global styles
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f8f9fa;
+  margin: 0;
+  padding: 20px;
+  color: $secondary-color;
+}
+
+h1 {
+  color: $primary-color;
+  text-align: center;
+}
+
+// Responsive
+@media (max-width: 600px) {
+  .add-task {
+    flex-direction: column;
+  }
+
+  .stats {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
